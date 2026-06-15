@@ -1,0 +1,1 @@
+import{j as o,x as s}from"./index-LusS1iY4.js";import{P as r,O as l}from"./constants-BV32YFCZ.js";function x({status:a,type:t="order"}){const e=(t==="payment"?r:l)[a]||{label:a,color:"text-slate-400 bg-slate-400/10"};return o.jsx("span",{className:s("badge text-xs font-medium",e.color),children:e.label})}export{x as O};

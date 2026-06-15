@@ -1,0 +1,1 @@
+import{j as n}from"./index-LusS1iY4.js";const l=({className:e="",variant:r="rectangular",...t})=>{const s="animate-pulse bg-white/5 border border-white/5",a={rectangular:"rounded-xl",circular:"rounded-full",text:"rounded-md h-4 w-full"};return n.jsx("div",{className:`${s} ${a[r]} ${e}`,...t})};export{l as S};

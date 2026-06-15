@@ -1,0 +1,1 @@
+import{q as e}from"./index-LusS1iY4.js";const d={createOrder:r=>e.post("/orders",r),getMyOrders:r=>e.get("/orders",{params:r}),getOrder:r=>e.get(`/orders/${r}`),cancelOrder:(r,o)=>e.put(`/orders/${r}/cancel`,{reason:o})};export{d as o};
